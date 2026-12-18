@@ -1,0 +1,5205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 1,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.8569854761683,
+        "LATITUDE": -31.952943054620746,
+        "MOST_RECORDED_ROAD": "William St",
+        "ROAD_RECORDS": 123,
+        "CRASHES_2024": 279,
+        "CRASHES_2025": 261,
+        "MEAN_ANNUAL_COUNT": 270.0,
+        "RECENT_WEIGHTED": 266.4,
+        "NEIGHBOUR_BLEND": 241.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8510188,
+              -31.9568129
+            ],
+            [
+              115.8616071,
+              -31.9579393
+            ],
+            [
+              115.8629517,
+              -31.949073
+            ],
+            [
+              115.8523643,
+              -31.9479467
+            ],
+            [
+              115.8510188,
+              -31.9568129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 2,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.84639776441888,
+        "LATITUDE": -31.951816356555838,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 215,
+        "CRASHES_2024": 243,
+        "CRASHES_2025": 243,
+        "MEAN_ANNUAL_COUNT": 243.0,
+        "RECENT_WEIGHTED": 243.0,
+        "NEIGHBOUR_BLEND": 219.32500000000002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8404308,
+              -31.9556858
+            ],
+            [
+              115.8510188,
+              -31.9568129
+            ],
+            [
+              115.8523643,
+              -31.9479467
+            ],
+            [
+              115.8417771,
+              -31.9468197
+            ],
+            [
+              115.8404308,
+              -31.9556858
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3577",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3577",
+        "TARGET_YEAR": 2027,
+        "RANK": 3,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3577,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3576500.0,
+        "LONGITUDE": 115.84774354262674,
+        "LATITUDE": -31.942950216183938,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 63,
+        "CRASHES_2024": 163,
+        "CRASHES_2025": 183,
+        "MEAN_ANNUAL_COUNT": 173.0,
+        "RECENT_WEIGHTED": 177.0,
+        "NEIGHBOUR_BLEND": 167.6875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8417771,
+              -31.9468197
+            ],
+            [
+              115.8523643,
+              -31.9479467
+            ],
+            [
+              115.8537095,
+              -31.9390805
+            ],
+            [
+              115.8431232,
+              -31.9379536
+            ],
+            [
+              115.8417771,
+              -31.9468197
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3577",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3577",
+        "TARGET_YEAR": 2027,
+        "RANK": 4,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3577,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3576500.0,
+        "LONGITUDE": 115.85833039116235,
+        "LATITUDE": -31.94407680762814,
+        "MOST_RECORDED_ROAD": "Fitzgerald St",
+        "ROAD_RECORDS": 53,
+        "CRASHES_2024": 143,
+        "CRASHES_2025": 168,
+        "MEAN_ANNUAL_COUNT": 155.5,
+        "RECENT_WEIGHTED": 160.5,
+        "NEIGHBOUR_BLEND": 154.3375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8523643,
+              -31.9479467
+            ],
+            [
+              115.8629517,
+              -31.949073
+            ],
+            [
+              115.8642961,
+              -31.9402067
+            ],
+            [
+              115.8537095,
+              -31.9390805
+            ],
+            [
+              115.8523643,
+              -31.9479467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1511_-3577",
+      "properties": {
+        "CELL_ID": "AA1K_-1511_-3577",
+        "TARGET_YEAR": 2027,
+        "RANK": 5,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1511,
+        "GY": -3577,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1510500.0,
+        "CENTRE_N_M": -3576500.0,
+        "LONGITUDE": 115.83715691711386,
+        "LATITUDE": -31.941822891716125,
+        "MOST_RECORDED_ROAD": "Thomas St",
+        "ROAD_RECORDS": 142,
+        "CRASHES_2024": 147,
+        "CRASHES_2025": 158,
+        "MEAN_ANNUAL_COUNT": 152.5,
+        "RECENT_WEIGHTED": 154.7,
+        "NEIGHBOUR_BLEND": 142.4875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8311902,
+              -31.9456919
+            ],
+            [
+              115.8417771,
+              -31.9468197
+            ],
+            [
+              115.8431232,
+              -31.9379536
+            ],
+            [
+              115.8325371,
+              -31.936826
+            ],
+            [
+              115.8311902,
+              -31.9456919
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3577",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3577",
+        "TARGET_YEAR": 2027,
+        "RANK": 6,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3577,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3576500.0,
+        "LONGITUDE": 115.86891746258233,
+        "LATITUDE": -31.94520266602273,
+        "MOST_RECORDED_ROAD": "Beaufort St",
+        "ROAD_RECORDS": 62,
+        "CRASHES_2024": 146,
+        "CRASHES_2025": 134,
+        "MEAN_ANNUAL_COUNT": 140.0,
+        "RECENT_WEIGHTED": 137.6,
+        "NEIGHBOUR_BLEND": 134.9125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8629517,
+              -31.949073
+            ],
+            [
+              115.8735393,
+              -31.9501985
+            ],
+            [
+              115.8748828,
+              -31.9413322
+            ],
+            [
+              115.8642961,
+              -31.9402067
+            ],
+            [
+              115.8629517,
+              -31.949073
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3579",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3579",
+        "TARGET_YEAR": 2027,
+        "RANK": 7,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3579,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3578500.0,
+        "LONGITUDE": 115.84505176313314,
+        "LATITUDE": -31.960682589463868,
+        "MOST_RECORDED_ROAD": "Kwinana Fwy",
+        "ROAD_RECORDS": 144,
+        "CRASHES_2024": 136,
+        "CRASHES_2025": 140,
+        "MEAN_ANNUAL_COUNT": 138.0,
+        "RECENT_WEIGHTED": 138.8,
+        "NEIGHBOUR_BLEND": 129.375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8390843,
+              -31.964552
+            ],
+            [
+              115.8496732,
+              -31.9656793
+            ],
+            [
+              115.8510188,
+              -31.9568129
+            ],
+            [
+              115.8404308,
+              -31.9556858
+            ],
+            [
+              115.8390843,
+              -31.964552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1500_-3585",
+      "properties": {
+        "CELL_ID": "AA1K_-1500_-3585",
+        "TARGET_YEAR": 2027,
+        "RANK": 8,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1500,
+        "GY": -3585,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1499500.0,
+        "CENTRE_N_M": -3584500.0,
+        "LONGITUDE": 115.94291868194232,
+        "LATITUDE": -32.02512338801479,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 189,
+        "CRASHES_2024": 142,
+        "CRASHES_2025": 124,
+        "MEAN_ANNUAL_COUNT": 133.0,
+        "RECENT_WEIGHTED": 129.4,
+        "NEIGHBOUR_BLEND": 113.03750000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9369511,
+              -32.028997
+            ],
+            [
+              115.9475474,
+              -32.0301175
+            ],
+            [
+              115.9488858,
+              -32.0212496
+            ],
+            [
+              115.9382904,
+              -32.0201291
+            ],
+            [
+              115.9369511,
+              -32.028997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3573",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3573",
+        "TARGET_YEAR": 2027,
+        "RANK": 9,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3573,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3572500.0,
+        "LONGITUDE": 115.82137557195776,
+        "LATITUDE": -31.904103682422793,
+        "MOST_RECORDED_ROAD": "Hutton St",
+        "ROAD_RECORDS": 56,
+        "CRASHES_2024": 109,
+        "CRASHES_2025": 123,
+        "MEAN_ANNUAL_COUNT": 116.0,
+        "RECENT_WEIGHTED": 118.8,
+        "NEIGHBOUR_BLEND": 100.75000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8154104,
+              -31.9079719
+            ],
+            [
+              115.8259934,
+              -31.9091007
+            ],
+            [
+              115.8273403,
+              -31.9002352
+            ],
+            [
+              115.8167582,
+              -31.8991066
+            ],
+            [
+              115.8154104,
+              -31.9079719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 10,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.8702612915615,
+        "LATITUDE": -31.936336404866395,
+        "MOST_RECORDED_ROAD": "Beaufort St",
+        "ROAD_RECORDS": 97,
+        "CRASHES_2024": 120,
+        "CRASHES_2025": 96,
+        "MEAN_ANNUAL_COUNT": 108.0,
+        "RECENT_WEIGHTED": 103.2,
+        "NEIGHBOUR_BLEND": 103.67500000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8642961,
+              -31.9402067
+            ],
+            [
+              115.8748828,
+              -31.9413322
+            ],
+            [
+              115.8762261,
+              -31.9324659
+            ],
+            [
+              115.8656402,
+              -31.9313406
+            ],
+            [
+              115.8642961,
+              -31.9402067
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1515_-3573",
+      "properties": {
+        "CELL_ID": "AA1K_-1515_-3573",
+        "TARGET_YEAR": 2027,
+        "RANK": 11,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1515,
+        "GY": -3573,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1514500.0,
+        "CENTRE_N_M": -3572500.0,
+        "LONGITUDE": 115.80021078526202,
+        "LATITUDE": -31.90184475701534,
+        "MOST_RECORDED_ROAD": "Scarborough Beach Rd",
+        "ROAD_RECORDS": 74,
+        "CRASHES_2024": 102,
+        "CRASHES_2025": 109,
+        "MEAN_ANNUAL_COUNT": 105.5,
+        "RECENT_WEIGHTED": 106.9,
+        "NEIGHBOUR_BLEND": 90.80000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7942449,
+              -31.9057121
+            ],
+            [
+              115.8048275,
+              -31.9068424
+            ],
+            [
+              115.8061762,
+              -31.8979772
+            ],
+            [
+              115.7955945,
+              -31.896847
+            ],
+            [
+              115.7942449,
+              -31.9057121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1511_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1511_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 12,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1511,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1510500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.83850333531932,
+        "LATITUDE": -31.932956950276846,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 64,
+        "CRASHES_2024": 110,
+        "CRASHES_2025": 100,
+        "MEAN_ANNUAL_COUNT": 105.0,
+        "RECENT_WEIGHTED": 103.0,
+        "NEIGHBOUR_BLEND": 98.825
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8325371,
+              -31.936826
+            ],
+            [
+              115.8431232,
+              -31.9379536
+            ],
+            [
+              115.8444691,
+              -31.9290877
+            ],
+            [
+              115.8338839,
+              -31.9279602
+            ],
+            [
+              115.8325371,
+              -31.936826
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3580",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3580",
+        "TARGET_YEAR": 2027,
+        "RANK": 13,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3580,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3579500.0,
+        "LONGITUDE": 115.84370553871437,
+        "LATITUDE": -31.969548915147275,
+        "MOST_RECORDED_ROAD": "Kwinana Fwy",
+        "ROAD_RECORDS": 193,
+        "CRASHES_2024": 105,
+        "CRASHES_2025": 100,
+        "MEAN_ANNUAL_COUNT": 102.5,
+        "RECENT_WEIGHTED": 101.5,
+        "NEIGHBOUR_BLEND": 88.6375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8377375,
+              -31.9734184
+            ],
+            [
+              115.8483273,
+              -31.9745457
+            ],
+            [
+              115.8496732,
+              -31.9656793
+            ],
+            [
+              115.8390843,
+              -31.964552
+            ],
+            [
+              115.8377375,
+              -31.9734184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 14,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.86757341085718,
+        "LATITUDE": -31.95406901957263,
+        "MOST_RECORDED_ROAD": "Wellington St",
+        "ROAD_RECORDS": 32,
+        "CRASHES_2024": 99,
+        "CRASHES_2025": 102,
+        "MEAN_ANNUAL_COUNT": 100.5,
+        "RECENT_WEIGHTED": 101.1,
+        "NEIGHBOUR_BLEND": 100.25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8616071,
+              -31.9579393
+            ],
+            [
+              115.8721956,
+              -31.959065
+            ],
+            [
+              115.8735393,
+              -31.9501985
+            ],
+            [
+              115.8629517,
+              -31.949073
+            ],
+            [
+              115.8616071,
+              -31.9579393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1503_-3582",
+      "properties": {
+        "CELL_ID": "AA1K_-1503_-3582",
+        "TARGET_YEAR": 2027,
+        "RANK": 15,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1503,
+        "GY": -3582,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1502500.0,
+        "CENTRE_N_M": -3581500.0,
+        "LONGITUDE": 115.9151552636922,
+        "LATITUDE": -31.995156319404476,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 105,
+        "CRASHES_2024": 117,
+        "CRASHES_2025": 78,
+        "MEAN_ANNUAL_COUNT": 97.5,
+        "RECENT_WEIGHTED": 89.7,
+        "NEIGHBOUR_BLEND": 86.1375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9091884,
+              -31.9990287
+            ],
+            [
+              115.9197814,
+              -32.0001511
+            ],
+            [
+              115.9211217,
+              -31.9912837
+            ],
+            [
+              115.9105295,
+              -31.9901614
+            ],
+            [
+              115.9091884,
+              -31.9990287
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1501_-3584",
+      "properties": {
+        "CELL_ID": "AA1K_-1501_-3584",
+        "TARGET_YEAR": 2027,
+        "RANK": 16,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1501,
+        "GY": -3584,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1500500.0,
+        "CENTRE_N_M": -3583500.0,
+        "LONGITUDE": 115.93366248015657,
+        "LATITUDE": -32.01513479170467,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 145,
+        "CRASHES_2024": 92,
+        "CRASHES_2025": 99,
+        "MEAN_ANNUAL_COUNT": 95.5,
+        "RECENT_WEIGHTED": 96.9,
+        "NEIGHBOUR_BLEND": 85.3875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9276951,
+              -32.019008
+            ],
+            [
+              115.9382904,
+              -32.0201291
+            ],
+            [
+              115.9396294,
+              -32.0112614
+            ],
+            [
+              115.929035,
+              -32.0101403
+            ],
+            [
+              115.9276951,
+              -32.019008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3584",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3584",
+        "TARGET_YEAR": 2027,
+        "RANK": 17,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3584,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3583500.0,
+        "LONGITUDE": 115.85950441975442,
+        "LATITUDE": -32.007269094540305,
+        "MOST_RECORDED_ROAD": "Canning Hwy",
+        "ROAD_RECORDS": 101,
+        "CRASHES_2024": 110,
+        "CRASHES_2025": 80,
+        "MEAN_ANNUAL_COUNT": 95.0,
+        "RECENT_WEIGHTED": 89.0,
+        "NEIGHBOUR_BLEND": 82.125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8535348,
+              -32.0111393
+            ],
+            [
+              115.8641285,
+              -32.0122656
+            ],
+            [
+              115.8654736,
+              -32.0033986
+            ],
+            [
+              115.8548808,
+              -32.0022724
+            ],
+            [
+              115.8535348,
+              -32.0111393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1506_-3597",
+      "properties": {
+        "CELL_ID": "AA1K_-1506_-3597",
+        "TARGET_YEAR": 2027,
+        "RANK": 18,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1506,
+        "GY": -3597,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1505500.0,
+        "CENTRE_N_M": -3596500.0,
+        "LONGITUDE": 115.86320343064764,
+        "LATITUDE": -32.12480140492664,
+        "MOST_RECORDED_ROAD": "Beeliar Dr",
+        "ROAD_RECORDS": 91,
+        "CRASHES_2024": 103,
+        "CRASHES_2025": 85,
+        "MEAN_ANNUAL_COUNT": 94.0,
+        "RECENT_WEIGHTED": 90.4,
+        "NEIGHBOUR_BLEND": 80.7375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8572274,
+              -32.1286724
+            ],
+            [
+              115.8678328,
+              -32.1297986
+            ],
+            [
+              115.869179,
+              -32.1209302
+            ],
+            [
+              115.8585745,
+              -32.1198041
+            ],
+            [
+              115.8572274,
+              -32.1286724
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3570",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3570",
+        "TARGET_YEAR": 2027,
+        "RANK": 19,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3570,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3569500.0,
+        "LONGITUDE": 115.92064594272149,
+        "LATITUDE": -31.88763389360253,
+        "MOST_RECORDED_ROAD": "Karrinyup Morley Hwy",
+        "ROAD_RECORDS": 73,
+        "CRASHES_2024": 98,
+        "CRASHES_2025": 87,
+        "MEAN_ANNUAL_COUNT": 92.5,
+        "RECENT_WEIGHTED": 90.3,
+        "NEIGHBOUR_BLEND": 78.2625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9146852,
+              -31.8915059
+            ],
+            [
+              115.9252677,
+              -31.8926278
+            ],
+            [
+              115.9266062,
+              -31.8837617
+            ],
+            [
+              115.9160246,
+              -31.8826399
+            ],
+            [
+              115.9146852,
+              -31.8915059
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1514_-3568",
+      "properties": {
+        "CELL_ID": "AA1K_-1514_-3568",
+        "TARGET_YEAR": 2027,
+        "RANK": 20,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1514,
+        "GY": -3568,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1513500.0,
+        "CENTRE_N_M": -3567500.0,
+        "LONGITUDE": 115.81753140040497,
+        "LATITUDE": -31.858649217117936,
+        "MOST_RECORDED_ROAD": "Reid Hwy",
+        "ROAD_RECORDS": 156,
+        "CRASHES_2024": 90,
+        "CRASHES_2025": 91,
+        "MEAN_ANNUAL_COUNT": 90.5,
+        "RECENT_WEIGHTED": 90.7,
+        "NEIGHBOUR_BLEND": 78.1875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8115686,
+              -31.8625171
+            ],
+            [
+              115.8221471,
+              -31.8636461
+            ],
+            [
+              115.8234938,
+              -31.8547812
+            ],
+            [
+              115.8129161,
+              -31.8536523
+            ],
+            [
+              115.8115686,
+              -31.8625171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1500_-3589",
+      "properties": {
+        "CELL_ID": "AA1K_-1500_-3589",
+        "TARGET_YEAR": 2027,
+        "RANK": 21,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1500,
+        "GY": -3589,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1499500.0,
+        "CENTRE_N_M": -3588500.0,
+        "LONGITUDE": 115.93756167422707,
+        "LATITUDE": -32.06059577693311,
+        "MOST_RECORDED_ROAD": "Nicholson Rd",
+        "ROAD_RECORDS": 142,
+        "CRASHES_2024": 101,
+        "CRASHES_2025": 72,
+        "MEAN_ANNUAL_COUNT": 86.5,
+        "RECENT_WEIGHTED": 80.7,
+        "NEIGHBOUR_BLEND": 72.8375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9315919,
+              -32.0644694
+            ],
+            [
+              115.9421917,
+              -32.0655903
+            ],
+            [
+              115.943531,
+              -32.056722
+            ],
+            [
+              115.9329321,
+              -32.0556011
+            ],
+            [
+              115.9315919,
+              -32.0644694
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 22,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.85967508327207,
+        "LATITUDE": -31.935210652980803,
+        "MOST_RECORDED_ROAD": "Fitzgerald St",
+        "ROAD_RECORDS": 117,
+        "CRASHES_2024": 88,
+        "CRASHES_2025": 82,
+        "MEAN_ANNUAL_COUNT": 85.0,
+        "RECENT_WEIGHTED": 83.8,
+        "NEIGHBOUR_BLEND": 87.9875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8537095,
+              -31.9390805
+            ],
+            [
+              115.8642961,
+              -31.9402067
+            ],
+            [
+              115.8656402,
+              -31.9313406
+            ],
+            [
+              115.8550545,
+              -31.9302145
+            ],
+            [
+              115.8537095,
+              -31.9390805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3588",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3588",
+        "TARGET_YEAR": 2027,
+        "RANK": 23,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3588,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3587500.0,
+        "LONGITUDE": 115.85412063044815,
+        "LATITUDE": -32.042737689392176,
+        "MOST_RECORDED_ROAD": "Leach Hwy",
+        "ROAD_RECORDS": 76,
+        "CRASHES_2024": 99,
+        "CRASHES_2025": 71,
+        "MEAN_ANNUAL_COUNT": 85.0,
+        "RECENT_WEIGHTED": 79.4,
+        "NEIGHBOUR_BLEND": 72.4125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8481489,
+              -32.0466079
+            ],
+            [
+              115.858746,
+              -32.0477346
+            ],
+            [
+              115.860092,
+              -32.0388672
+            ],
+            [
+              115.8494957,
+              -32.0377406
+            ],
+            [
+              115.8481489,
+              -32.0466079
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1494_-3569",
+      "properties": {
+        "CELL_ID": "AA1K_-1494_-3569",
+        "TARGET_YEAR": 2027,
+        "RANK": 24,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1494,
+        "GY": -3569,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1493500.0,
+        "CENTRE_N_M": -3568500.0,
+        "LONGITUDE": 116.02780752486204,
+        "LATITUDE": -31.88994831960051,
+        "MOST_RECORDED_ROAD": "Roe Hwy",
+        "ROAD_RECORDS": 73,
+        "CRASHES_2024": 76,
+        "CRASHES_2025": 92,
+        "MEAN_ANNUAL_COUNT": 84.0,
+        "RECENT_WEIGHTED": 87.2,
+        "NEIGHBOUR_BLEND": 71.9875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.0218506,
+              -31.8938245
+            ],
+            [
+              116.0324344,
+              -31.894939
+            ],
+            [
+              116.033764,
+              -31.8860719
+            ],
+            [
+              116.0231811,
+              -31.8849575
+            ],
+            [
+              116.0218506,
+              -31.8938245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1511_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1511_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 25,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1511,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1510500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.83581027574733,
+        "LATITUDE": -31.95068892540397,
+        "MOST_RECORDED_ROAD": "Thomas St",
+        "ROAD_RECORDS": 69,
+        "CRASHES_2024": 87,
+        "CRASHES_2025": 78,
+        "MEAN_ANNUAL_COUNT": 82.5,
+        "RECENT_WEIGHTED": 80.7,
+        "NEIGHBOUR_BLEND": 87.6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.829843,
+              -31.954558
+            ],
+            [
+              115.8404308,
+              -31.9556858
+            ],
+            [
+              115.8417771,
+              -31.9468197
+            ],
+            [
+              115.8311902,
+              -31.9456919
+            ],
+            [
+              115.829843,
+              -31.954558
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1512_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1512_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 26,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1512,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1511500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.82522301029206,
+        "LATITUDE": -31.94956076119116,
+        "MOST_RECORDED_ROAD": "Hay St",
+        "ROAD_RECORDS": 44,
+        "CRASHES_2024": 79,
+        "CRASHES_2025": 84,
+        "MEAN_ANNUAL_COUNT": 81.5,
+        "RECENT_WEIGHTED": 82.5,
+        "NEIGHBOUR_BLEND": 75.17500000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8192554,
+              -31.9534294
+            ],
+            [
+              115.829843,
+              -31.954558
+            ],
+            [
+              115.8311902,
+              -31.9456919
+            ],
+            [
+              115.8206035,
+              -31.9445635
+            ],
+            [
+              115.8192554,
+              -31.9534294
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1515_-3572",
+      "properties": {
+        "CELL_ID": "AA1K_-1515_-3572",
+        "TARGET_YEAR": 2027,
+        "RANK": 27,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1515,
+        "GY": -3572,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1514500.0,
+        "CENTRE_N_M": -3571500.0,
+        "LONGITUDE": 115.80155976069253,
+        "LATITUDE": -31.89297960858235,
+        "MOST_RECORDED_ROAD": "Cedric St",
+        "ROAD_RECORDS": 58,
+        "CRASHES_2024": 72,
+        "CRASHES_2025": 87,
+        "MEAN_ANNUAL_COUNT": 79.5,
+        "RECENT_WEIGHTED": 82.5,
+        "NEIGHBOUR_BLEND": 72.5625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7955945,
+              -31.896847
+            ],
+            [
+              115.8061762,
+              -31.8979772
+            ],
+            [
+              115.8075246,
+              -31.889112
+            ],
+            [
+              115.7969438,
+              -31.887982
+            ],
+            [
+              115.7955945,
+              -31.896847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1495_-3569",
+      "properties": {
+        "CELL_ID": "AA1K_-1495_-3569",
+        "TARGET_YEAR": 2027,
+        "RANK": 28,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1495,
+        "GY": -3569,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1494500.0,
+        "CENTRE_N_M": -3568500.0,
+        "LONGITUDE": 116.01722425490846,
+        "LATITUDE": -31.88883357024811,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 98,
+        "CRASHES_2024": 78,
+        "CRASHES_2025": 79,
+        "MEAN_ANNUAL_COUNT": 78.5,
+        "RECENT_WEIGHTED": 78.7,
+        "NEIGHBOUR_BLEND": 69.1875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.011267,
+              -31.8927094
+            ],
+            [
+              116.0218506,
+              -31.8938245
+            ],
+            [
+              116.0231811,
+              -31.8849575
+            ],
+            [
+              116.0125984,
+              -31.8838425
+            ],
+            [
+              116.011267,
+              -31.8927094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 29,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.84908909781191,
+        "LATITUDE": -31.934084168108956,
+        "MOST_RECORDED_ROAD": "Wanneroo Rd",
+        "ROAD_RECORDS": 57,
+        "CRASHES_2024": 77,
+        "CRASHES_2025": 79,
+        "MEAN_ANNUAL_COUNT": 78.0,
+        "RECENT_WEIGHTED": 78.4,
+        "NEIGHBOUR_BLEND": 82.4625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8431232,
+              -31.9379536
+            ],
+            [
+              115.8537095,
+              -31.9390805
+            ],
+            [
+              115.8550545,
+              -31.9302145
+            ],
+            [
+              115.8444691,
+              -31.9290877
+            ],
+            [
+              115.8431232,
+              -31.9379536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1502_-3584",
+      "properties": {
+        "CELL_ID": "AA1K_-1502_-3584",
+        "TARGET_YEAR": 2027,
+        "RANK": 30,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1502,
+        "GY": -3584,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1501500.0,
+        "CENTRE_N_M": -3583500.0,
+        "LONGITUDE": 115.92306780393432,
+        "LATITUDE": -32.01401332157956,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 62,
+        "CRASHES_2024": 74,
+        "CRASHES_2025": 80,
+        "MEAN_ANNUAL_COUNT": 77.0,
+        "RECENT_WEIGHTED": 78.2,
+        "NEIGHBOUR_BLEND": 69.0125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9171001,
+              -32.0178861
+            ],
+            [
+              115.9276951,
+              -32.019008
+            ],
+            [
+              115.929035,
+              -32.0101403
+            ],
+            [
+              115.9184409,
+              -32.0090185
+            ],
+            [
+              115.9171001,
+              -32.0178861
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 31,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.88084772254183,
+        "LATITUDE": -31.93746142373975,
+        "MOST_RECORDED_ROAD": "Guildford Rd",
+        "ROAD_RECORDS": 87,
+        "CRASHES_2024": 84,
+        "CRASHES_2025": 69,
+        "MEAN_ANNUAL_COUNT": 76.5,
+        "RECENT_WEIGHTED": 73.5,
+        "NEIGHBOUR_BLEND": 74.2125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8748828,
+              -31.9413322
+            ],
+            [
+              115.8854698,
+              -31.9424569
+            ],
+            [
+              115.8868122,
+              -31.9335905
+            ],
+            [
+              115.8762261,
+              -31.9324659
+            ],
+            [
+              115.8748828,
+              -31.9413322
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1506_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1506_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 32,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1506,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1505500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.89277625621345,
+        "LATITUDE": -31.929719327841635,
+        "MOST_RECORDED_ROAD": "Guildford Rd",
+        "ROAD_RECORDS": 77,
+        "CRASHES_2024": 69,
+        "CRASHES_2025": 82,
+        "MEAN_ANNUAL_COUNT": 75.5,
+        "RECENT_WEIGHTED": 78.1,
+        "NEIGHBOUR_BLEND": 66.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8868122,
+              -31.9335905
+            ],
+            [
+              115.8973985,
+              -31.9347143
+            ],
+            [
+              115.8987399,
+              -31.925848
+            ],
+            [
+              115.8881544,
+              -31.9247242
+            ],
+            [
+              115.8868122,
+              -31.9335905
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3577",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3577",
+        "TARGET_YEAR": 2027,
+        "RANK": 33,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3577,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3576500.0,
+        "LONGITUDE": 115.87950475674828,
+        "LATITUDE": -31.946327791341687,
+        "MOST_RECORDED_ROAD": "Guildford Rd",
+        "ROAD_RECORDS": 67,
+        "CRASHES_2024": 80,
+        "CRASHES_2025": 69,
+        "MEAN_ANNUAL_COUNT": 74.5,
+        "RECENT_WEIGHTED": 72.3,
+        "NEIGHBOUR_BLEND": 72.2375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8735393,
+              -31.9501985
+            ],
+            [
+              115.8841271,
+              -31.9513233
+            ],
+            [
+              115.8854698,
+              -31.9424569
+            ],
+            [
+              115.8748828,
+              -31.9413322
+            ],
+            [
+              115.8735393,
+              -31.9501985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3569",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3569",
+        "TARGET_YEAR": 2027,
+        "RANK": 34,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3569,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3568500.0,
+        "LONGITUDE": 115.85850174410102,
+        "LATITUDE": -31.872024395825942,
+        "MOST_RECORDED_ROAD": "Mirrabooka Av",
+        "ROAD_RECORDS": 61,
+        "CRASHES_2024": 65,
+        "CRASHES_2025": 81,
+        "MEAN_ANNUAL_COUNT": 73.0,
+        "RECENT_WEIGHTED": 76.2,
+        "NEIGHBOUR_BLEND": 62.28750000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8525397,
+              -31.8758939
+            ],
+            [
+              115.8631199,
+              -31.8770201
+            ],
+            [
+              115.8644634,
+              -31.8681547
+            ],
+            [
+              115.853884,
+              -31.8670286
+            ],
+            [
+              115.8525397,
+              -31.8758939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3581",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3581",
+        "TARGET_YEAR": 2027,
+        "RANK": 35,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3581,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3580500.0,
+        "LONGITUDE": 115.90590424823881,
+        "LATITUDE": -31.98516644307882,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 79,
+        "CRASHES_2024": 78,
+        "CRASHES_2025": 68,
+        "MEAN_ANNUAL_COUNT": 73.0,
+        "RECENT_WEIGHTED": 71.0,
+        "NEIGHBOUR_BLEND": 67.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8999376,
+              -31.9890384
+            ],
+            [
+              115.9105295,
+              -31.9901614
+            ],
+            [
+              115.9118705,
+              -31.9812943
+            ],
+            [
+              115.9012794,
+              -31.9801713
+            ],
+            [
+              115.8999376,
+              -31.9890384
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1505_-3580",
+      "properties": {
+        "CELL_ID": "AA1K_-1505_-3580",
+        "TARGET_YEAR": 2027,
+        "RANK": 36,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1505,
+        "GY": -3580,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1504500.0,
+        "CENTRE_N_M": -3579500.0,
+        "LONGITUDE": 115.89665496078828,
+        "LATITUDE": -31.975176139745685,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 74,
+        "CRASHES_2024": 70,
+        "CRASHES_2025": 74,
+        "MEAN_ANNUAL_COUNT": 72.0,
+        "RECENT_WEIGHTED": 72.8,
+        "NEIGHBOUR_BLEND": 66.325
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8906885,
+              -31.9790477
+            ],
+            [
+              115.9012794,
+              -31.9801713
+            ],
+            [
+              115.902621,
+              -31.9713044
+            ],
+            [
+              115.892031,
+              -31.9701808
+            ],
+            [
+              115.8906885,
+              -31.9790477
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1503_-3579",
+      "properties": {
+        "CELL_ID": "AA1K_-1503_-3579",
+        "TARGET_YEAR": 2027,
+        "RANK": 37,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1503,
+        "GY": -3579,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1502500.0,
+        "CENTRE_N_M": -3578500.0,
+        "LONGITUDE": 115.91917646688513,
+        "LATITUDE": -31.968554824987084,
+        "MOST_RECORDED_ROAD": "Rivervale Wattle Grove Link",
+        "ROAD_RECORDS": 106,
+        "CRASHES_2024": 80,
+        "CRASHES_2025": 64,
+        "MEAN_ANNUAL_COUNT": 72.0,
+        "RECENT_WEIGHTED": 68.8,
+        "NEIGHBOUR_BLEND": 64.875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9132112,
+              -31.9724272
+            ],
+            [
+              115.9238017,
+              -31.9735493
+            ],
+            [
+              115.9251413,
+              -31.9646822
+            ],
+            [
+              115.9145517,
+              -31.9635602
+            ],
+            [
+              115.9132112,
+              -31.9724272
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1497_-3582",
+      "properties": {
+        "CELL_ID": "AA1K_-1497_-3582",
+        "TARGET_YEAR": 2027,
+        "RANK": 38,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1497,
+        "GY": -3582,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1496500.0,
+        "CENTRE_N_M": -3581500.0,
+        "LONGITUDE": 115.97871494496752,
+        "LATITUDE": -32.001877261156146,
+        "MOST_RECORDED_ROAD": "Rivervale Wattle Grove Link",
+        "ROAD_RECORDS": 79,
+        "CRASHES_2024": 72,
+        "CRASHES_2025": 71,
+        "MEAN_ANNUAL_COUNT": 71.5,
+        "RECENT_WEIGHTED": 71.3,
+        "NEIGHBOUR_BLEND": 61.462500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.97275,
+              -32.0057521
+            ],
+            [
+              115.9833444,
+              -32.0068702
+            ],
+            [
+              115.9846795,
+              -31.9980022
+            ],
+            [
+              115.974086,
+              -31.9968843
+            ],
+            [
+              115.97275,
+              -32.0057521
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3568",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3568",
+        "TARGET_YEAR": 2027,
+        "RANK": 39,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3568,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3567500.0,
+        "LONGITUDE": 115.82810959530185,
+        "LATITUDE": -31.8597777808113,
+        "MOST_RECORDED_ROAD": "Wanneroo Rd",
+        "ROAD_RECORDS": 99,
+        "CRASHES_2024": 68,
+        "CRASHES_2025": 71,
+        "MEAN_ANNUAL_COUNT": 69.5,
+        "RECENT_WEIGHTED": 70.1,
+        "NEIGHBOUR_BLEND": 60.962500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8221471,
+              -31.8636461
+            ],
+            [
+              115.8327258,
+              -31.8647743
+            ],
+            [
+              115.8340717,
+              -31.8559093
+            ],
+            [
+              115.8234938,
+              -31.8547812
+            ],
+            [
+              115.8221471,
+              -31.8636461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1512_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1512_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 40,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1512,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1511500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.829264853859,
+        "LATITUDE": -31.92296325673135,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 80,
+        "CRASHES_2024": 63,
+        "CRASHES_2025": 71,
+        "MEAN_ANNUAL_COUNT": 67.0,
+        "RECENT_WEIGHTED": 68.6,
+        "NEIGHBOUR_BLEND": 62.5125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8232989,
+              -31.9268319
+            ],
+            [
+              115.8338839,
+              -31.9279602
+            ],
+            [
+              115.8352304,
+              -31.9190944
+            ],
+            [
+              115.8246463,
+              -31.9179662
+            ],
+            [
+              115.8232989,
+              -31.9268319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1496_-3569",
+      "properties": {
+        "CELL_ID": "AA1K_-1496_-3569",
+        "TARGET_YEAR": 2027,
+        "RANK": 41,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1496,
+        "GY": -3569,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1495500.0,
+        "CENTRE_N_M": -3568500.0,
+        "LONGITUDE": 116.00664120546367,
+        "LATITUDE": -31.88771808799111,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 89,
+        "CRASHES_2024": 62,
+        "CRASHES_2025": 72,
+        "MEAN_ANNUAL_COUNT": 67.0,
+        "RECENT_WEIGHTED": 69.0,
+        "NEIGHBOUR_BLEND": 57.65
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.0006836,
+              -31.8915935
+            ],
+            [
+              116.011267,
+              -31.8927094
+            ],
+            [
+              116.0125984,
+              -31.8838425
+            ],
+            [
+              116.0020159,
+              -31.8827267
+            ],
+            [
+              116.0006836,
+              -31.8915935
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3585",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3585",
+        "TARGET_YEAR": 2027,
+        "RANK": 42,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3585,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3584500.0,
+        "LONGITUDE": 115.84756482581525,
+        "LATITUDE": -32.01500938934078,
+        "MOST_RECORDED_ROAD": "Canning Hwy",
+        "ROAD_RECORDS": 93,
+        "CRASHES_2024": 67,
+        "CRASHES_2025": 66,
+        "MEAN_ANNUAL_COUNT": 66.5,
+        "RECENT_WEIGHTED": 66.3,
+        "NEIGHBOUR_BLEND": 60.087500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8415944,
+              -32.0188792
+            ],
+            [
+              115.8521887,
+              -32.0200063
+            ],
+            [
+              115.8535348,
+              -32.0111393
+            ],
+            [
+              115.8429414,
+              -32.0100123
+            ],
+            [
+              115.8415944,
+              -32.0188792
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1502_-3582",
+      "properties": {
+        "CELL_ID": "AA1K_-1502_-3582",
+        "TARGET_YEAR": 2027,
+        "RANK": 43,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1502,
+        "GY": -3582,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1501500.0,
+        "CENTRE_N_M": -3581500.0,
+        "LONGITUDE": 115.92574798889206,
+        "LATITUDE": -31.9962783103218,
+        "MOST_RECORDED_ROAD": "Welshpool Rd",
+        "ROAD_RECORDS": 39,
+        "CRASHES_2024": 74,
+        "CRASHES_2025": 58,
+        "MEAN_ANNUAL_COUNT": 66.0,
+        "RECENT_WEIGHTED": 62.8,
+        "NEIGHBOUR_BLEND": 60.85000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9197814,
+              -32.0001511
+            ],
+            [
+              115.9303747,
+              -32.0012728
+            ],
+            [
+              115.9317141,
+              -31.9924053
+            ],
+            [
+              115.9211217,
+              -31.9912837
+            ],
+            [
+              115.9197814,
+              -32.0001511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 44,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.86101955255252,
+        "LATITUDE": -31.92634459043968,
+        "MOST_RECORDED_ROAD": "Walcott St",
+        "ROAD_RECORDS": 50,
+        "CRASHES_2024": 70,
+        "CRASHES_2025": 61,
+        "MEAN_ANNUAL_COUNT": 65.5,
+        "RECENT_WEIGHTED": 63.7,
+        "NEIGHBOUR_BLEND": 62.56250000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8550545,
+              -31.9302145
+            ],
+            [
+              115.8656402,
+              -31.9313406
+            ],
+            [
+              115.8669841,
+              -31.9224745
+            ],
+            [
+              115.8563993,
+              -31.9213485
+            ],
+            [
+              115.8550545,
+              -31.9302145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3585",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3585",
+        "TARGET_YEAR": 2027,
+        "RANK": 45,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3585,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3584500.0,
+        "LONGITUDE": 115.85815880726388,
+        "LATITUDE": -32.016136101548575,
+        "MOST_RECORDED_ROAD": "Kwinana Fwy",
+        "ROAD_RECORDS": 97,
+        "CRASHES_2024": 69,
+        "CRASHES_2025": 62,
+        "MEAN_ANNUAL_COUNT": 65.5,
+        "RECENT_WEIGHTED": 64.1,
+        "NEIGHBOUR_BLEND": 58.737500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8521887,
+              -32.0200063
+            ],
+            [
+              115.8627832,
+              -32.0211327
+            ],
+            [
+              115.8641285,
+              -32.0122656
+            ],
+            [
+              115.8535348,
+              -32.0111393
+            ],
+            [
+              115.8521887,
+              -32.0200063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1517_-3589",
+      "properties": {
+        "CELL_ID": "AA1K_-1517_-3589",
+        "TARGET_YEAR": 2027,
+        "RANK": 46,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1517,
+        "GY": -3589,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1516500.0,
+        "CENTRE_N_M": -3588500.0,
+        "LONGITUDE": 115.7574052261197,
+        "LATITUDE": -32.04143439754933,
+        "MOST_RECORDED_ROAD": "Canning Hwy",
+        "ROAD_RECORDS": 49,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 71,
+        "MEAN_ANNUAL_COUNT": 65.0,
+        "RECENT_WEIGHTED": 67.4,
+        "NEIGHBOUR_BLEND": 57.0375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.75143,
+              -32.0453008
+            ],
+            [
+              115.762026,
+              -32.0464343
+            ],
+            [
+              115.76338,
+              -32.0375677
+            ],
+            [
+              115.7527849,
+              -32.0364344
+            ],
+            [
+              115.75143,
+              -32.0453008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1502_-3580",
+      "properties": {
+        "CELL_ID": "AA1K_-1502_-3580",
+        "TARGET_YEAR": 2027,
+        "RANK": 47,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1502,
+        "GY": -3580,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1501500.0,
+        "CENTRE_N_M": -3579500.0,
+        "LONGITUDE": 115.92842728508984,
+        "LATITUDE": -31.978543674586415,
+        "MOST_RECORDED_ROAD": "Rivervale Wattle Grove Link",
+        "ROAD_RECORDS": 100,
+        "CRASHES_2024": 80,
+        "CRASHES_2025": 49,
+        "MEAN_ANNUAL_COUNT": 64.5,
+        "RECENT_WEIGHTED": 58.3,
+        "NEIGHBOUR_BLEND": 57.8875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9224618,
+              -31.9824165
+            ],
+            [
+              115.9330533,
+              -31.9835379
+            ],
+            [
+              115.9343923,
+              -31.9746707
+            ],
+            [
+              115.9238017,
+              -31.9735493
+            ],
+            [
+              115.9224618,
+              -31.9824165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1502_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1502_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 48,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1502,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1501500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.93512164014392,
+        "LATITUDE": -31.934208715579217,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 63,
+        "CRASHES_2024": 58,
+        "CRASHES_2025": 67,
+        "MEAN_ANNUAL_COUNT": 62.5,
+        "RECENT_WEIGHTED": 64.3,
+        "NEIGHBOUR_BLEND": 56.3125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9291589,
+              -31.9380815
+            ],
+            [
+              115.9397461,
+              -31.9392025
+            ],
+            [
+              115.941084,
+              -31.9303357
+            ],
+            [
+              115.9304976,
+              -31.9292148
+            ],
+            [
+              115.9291589,
+              -31.9380815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1506_-3601",
+      "properties": {
+        "CELL_ID": "AA1K_-1506_-3601",
+        "TARGET_YEAR": 2027,
+        "RANK": 49,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1506,
+        "GY": -3601,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1505500.0,
+        "CENTRE_N_M": -3600500.0,
+        "LONGITUDE": 115.85781494471705,
+        "LATITUDE": -32.16027585765338,
+        "MOST_RECORDED_ROAD": "Kwinana Fwy",
+        "ROAD_RECORDS": 48,
+        "CRASHES_2024": 64,
+        "CRASHES_2025": 60,
+        "MEAN_ANNUAL_COUNT": 62.0,
+        "RECENT_WEIGHTED": 61.2,
+        "NEIGHBOUR_BLEND": 51.300000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8518367,
+              -32.1641469
+            ],
+            [
+              115.8624456,
+              -32.1652735
+            ],
+            [
+              115.8637927,
+              -32.1564046
+            ],
+            [
+              115.8531848,
+              -32.1552781
+            ],
+            [
+              115.8518367,
+              -32.1641469
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1496_-3587",
+      "properties": {
+        "CELL_ID": "AA1K_-1496_-3587",
+        "TARGET_YEAR": 2027,
+        "RANK": 50,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1496,
+        "GY": -3587,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1495500.0,
+        "CENTRE_N_M": -3586500.0,
+        "LONGITUDE": 115.98263281429557,
+        "LATITUDE": -32.04733627558292,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 104,
+        "CRASHES_2024": 63,
+        "CRASHES_2025": 61,
+        "MEAN_ANNUAL_COUNT": 62.0,
+        "RECENT_WEIGHTED": 61.6,
+        "NEIGHBOUR_BLEND": 53.1375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9766655,
+              -32.0512116
+            ],
+            [
+              115.9872644,
+              -32.0523294
+            ],
+            [
+              115.9885997,
+              -32.0434608
+            ],
+            [
+              115.9780017,
+              -32.0423431
+            ],
+            [
+              115.9766655,
+              -32.0512116
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3574",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3574",
+        "TARGET_YEAR": 2027,
+        "RANK": 51,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3574,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3573500.0,
+        "LONGITUDE": 115.91528843570066,
+        "LATITUDE": -31.92309898571258,
+        "MOST_RECORDED_ROAD": "Guildford Rd",
+        "ROAD_RECORDS": 84,
+        "CRASHES_2024": 62,
+        "CRASHES_2025": 61,
+        "MEAN_ANNUAL_COUNT": 61.5,
+        "RECENT_WEIGHTED": 61.3,
+        "NEIGHBOUR_BLEND": 53.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9093256,
+              -31.926971
+            ],
+            [
+              115.9199115,
+              -31.9280933
+            ],
+            [
+              115.9212509,
+              -31.9192268
+            ],
+            [
+              115.9106658,
+              -31.9181046
+            ],
+            [
+              115.9093256,
+              -31.926971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1517_-3591",
+      "properties": {
+        "CELL_ID": "AA1K_-1517_-3591",
+        "TARGET_YEAR": 2027,
+        "RANK": 52,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1517,
+        "GY": -3591,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1516500.0,
+        "CENTRE_N_M": -3590500.0,
+        "LONGITUDE": 115.75469597866362,
+        "LATITUDE": -32.059167521451485,
+        "MOST_RECORDED_ROAD": "Hampton Rd",
+        "ROAD_RECORDS": 59,
+        "CRASHES_2024": 62,
+        "CRASHES_2025": 60,
+        "MEAN_ANNUAL_COUNT": 61.0,
+        "RECENT_WEIGHTED": 60.6,
+        "NEIGHBOUR_BLEND": 54.6375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7487197,
+              -32.0630339
+            ],
+            [
+              115.7593174,
+              -32.0641676
+            ],
+            [
+              115.7606718,
+              -32.0553009
+            ],
+            [
+              115.750075,
+              -32.0541673
+            ],
+            [
+              115.7487197,
+              -32.0630339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1508_-3591",
+      "properties": {
+        "CELL_ID": "AA1K_-1508_-3591",
+        "TARGET_YEAR": 2027,
+        "RANK": 53,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1508,
+        "GY": -3591,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1507500.0,
+        "CENTRE_N_M": -3590500.0,
+        "LONGITUDE": 115.85008044345574,
+        "LATITUDE": -32.069340132505204,
+        "MOST_RECORDED_ROAD": "South St",
+        "ROAD_RECORDS": 62,
+        "CRASHES_2024": 66,
+        "CRASHES_2025": 56,
+        "MEAN_ANNUAL_COUNT": 61.0,
+        "RECENT_WEIGHTED": 59.0,
+        "NEIGHBOUR_BLEND": 53.45
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8441071,
+              -32.0732103
+            ],
+            [
+              115.8547068,
+              -32.0743374
+            ],
+            [
+              115.8560534,
+              -32.0654697
+            ],
+            [
+              115.8454546,
+              -32.0643428
+            ],
+            [
+              115.8441071,
+              -32.0732103
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 54,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.88219046578284,
+        "LATITUDE": -31.92859514834052,
+        "MOST_RECORDED_ROAD": "Beaufort St",
+        "ROAD_RECORDS": 50,
+        "CRASHES_2024": 71,
+        "CRASHES_2025": 50,
+        "MEAN_ANNUAL_COUNT": 60.5,
+        "RECENT_WEIGHTED": 56.3,
+        "NEIGHBOUR_BLEND": 57.37500000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8762261,
+              -31.9324659
+            ],
+            [
+              115.8868122,
+              -31.9335905
+            ],
+            [
+              115.8881544,
+              -31.9247242
+            ],
+            [
+              115.8775692,
+              -31.9235997
+            ],
+            [
+              115.8762261,
+              -31.9324659
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1502_-3583",
+      "properties": {
+        "CELL_ID": "AA1K_-1502_-3583",
+        "TARGET_YEAR": 2027,
+        "RANK": 55,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1502,
+        "GY": -3583,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1501500.0,
+        "CENTRE_N_M": -3582500.0,
+        "LONGITUDE": 115.92440800753566,
+        "LATITUDE": -32.00514576889049,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 87,
+        "CRASHES_2024": 65,
+        "CRASHES_2025": 56,
+        "MEAN_ANNUAL_COUNT": 60.5,
+        "RECENT_WEIGHTED": 58.7,
+        "NEIGHBOUR_BLEND": 59.737500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9184409,
+              -32.0090185
+            ],
+            [
+              115.929035,
+              -32.0101403
+            ],
+            [
+              115.9303747,
+              -32.0012728
+            ],
+            [
+              115.9197814,
+              -32.0001511
+            ],
+            [
+              115.9184409,
+              -32.0090185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3581",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3581",
+        "TARGET_YEAR": 2027,
+        "RANK": 56,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3581,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3580500.0,
+        "LONGITUDE": 115.85294939332861,
+        "LATITUDE": -31.979542352062687,
+        "MOST_RECORDED_ROAD": "Kwinana Fwy",
+        "ROAD_RECORDS": 92,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 59.0,
+        "RECENT_WEIGHTED": 59.0,
+        "NEIGHBOUR_BLEND": 52.550000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8469811,
+              -31.9834122
+            ],
+            [
+              115.857572,
+              -31.9845389
+            ],
+            [
+              115.8589172,
+              -31.9756723
+            ],
+            [
+              115.8483273,
+              -31.9745457
+            ],
+            [
+              115.8469811,
+              -31.9834122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1501_-3592",
+      "properties": {
+        "CELL_ID": "AA1K_-1501_-3592",
+        "TARGET_YEAR": 2027,
+        "RANK": 57,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1501,
+        "GY": -3592,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1500500.0,
+        "CENTRE_N_M": -3591500.0,
+        "LONGITUDE": 115.92293976480454,
+        "LATITUDE": -32.08607948331572,
+        "MOST_RECORDED_ROAD": "Nicholson Rd",
+        "ROAD_RECORDS": 86,
+        "CRASHES_2024": 46,
+        "CRASHES_2025": 69,
+        "MEAN_ANNUAL_COUNT": 57.5,
+        "RECENT_WEIGHTED": 62.1,
+        "NEIGHBOUR_BLEND": 48.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9169681,
+              -32.0899526
+            ],
+            [
+              115.9275702,
+              -32.0910746
+            ],
+            [
+              115.928911,
+              -32.0822061
+            ],
+            [
+              115.9183097,
+              -32.0810842
+            ],
+            [
+              115.9169681,
+              -32.0899526
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1501_-3581",
+      "properties": {
+        "CELL_ID": "AA1K_-1501_-3581",
+        "TARGET_YEAR": 2027,
+        "RANK": 58,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1501,
+        "GY": -3581,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1500500.0,
+        "CENTRE_N_M": -3580500.0,
+        "LONGITUDE": 115.9376798312401,
+        "LATITUDE": -31.98853209669615,
+        "MOST_RECORDED_ROAD": "Rivervale Wattle Grove Link",
+        "ROAD_RECORDS": 87,
+        "CRASHES_2024": 46,
+        "CRASHES_2025": 69,
+        "MEAN_ANNUAL_COUNT": 57.5,
+        "RECENT_WEIGHTED": 62.1,
+        "NEIGHBOUR_BLEND": 51.85
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9317141,
+              -31.9924053
+            ],
+            [
+              115.9423068,
+              -31.9935261
+            ],
+            [
+              115.9436451,
+              -31.9846587
+            ],
+            [
+              115.9330533,
+              -31.9835379
+            ],
+            [
+              115.9317141,
+              -31.9924053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1517_-3592",
+      "properties": {
+        "CELL_ID": "AA1K_-1517_-3592",
+        "TARGET_YEAR": 2027,
+        "RANK": 59,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1517,
+        "GY": -3592,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1516500.0,
+        "CENTRE_N_M": -3591500.0,
+        "LONGITUDE": 115.75334101781179,
+        "LATITUDE": -32.068034226250404,
+        "MOST_RECORDED_ROAD": "Hampton Rd",
+        "ROAD_RECORDS": 34,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 55,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 56.2,
+        "NEIGHBOUR_BLEND": 49.925000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7473642,
+              -32.0719006
+            ],
+            [
+              115.7579628,
+              -32.0730344
+            ],
+            [
+              115.7593174,
+              -32.0641676
+            ],
+            [
+              115.7487197,
+              -32.0630339
+            ],
+            [
+              115.7473642,
+              -32.0719006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1510_-3568",
+      "properties": {
+        "CELL_ID": "AA1K_-1510_-3568",
+        "TARGET_YEAR": 2027,
+        "RANK": 60,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1510,
+        "GY": -3568,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1509500.0,
+        "CENTRE_N_M": -3567500.0,
+        "LONGITUDE": 115.8598455170878,
+        "LATITUDE": -31.86315907752655,
+        "MOST_RECORDED_ROAD": "Mirrabooka Av",
+        "ROAD_RECORDS": 40,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 55,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 56.2,
+        "NEIGHBOUR_BLEND": 49.8375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.853884,
+              -31.8670286
+            ],
+            [
+              115.8644634,
+              -31.8681547
+            ],
+            [
+              115.8658066,
+              -31.8592893
+            ],
+            [
+              115.8552281,
+              -31.8581634
+            ],
+            [
+              115.853884,
+              -31.8670286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1506_-3580",
+      "properties": {
+        "CELL_ID": "AA1K_-1506_-3580",
+        "TARGET_YEAR": 2027,
+        "RANK": 61,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1506,
+        "GY": -3580,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1505500.0,
+        "CENTRE_N_M": -3579500.0,
+        "LONGITUDE": 115.8860646308279,
+        "LATITUDE": -31.974052161409734,
+        "MOST_RECORDED_ROAD": "Canning Hwy",
+        "ROAD_RECORDS": 54,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 55,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 56.2,
+        "NEIGHBOUR_BLEND": 53.362500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8800979,
+              -31.9779233
+            ],
+            [
+              115.8906885,
+              -31.9790477
+            ],
+            [
+              115.892031,
+              -31.9701808
+            ],
+            [
+              115.8814412,
+              -31.9690565
+            ],
+            [
+              115.8800979,
+              -31.9779233
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1506_-3571",
+      "properties": {
+        "CELL_ID": "AA1K_-1506_-3571",
+        "TARGET_YEAR": 2027,
+        "RANK": 62,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1506,
+        "GY": -3571,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1505500.0,
+        "CENTRE_N_M": -3570500.0,
+        "LONGITUDE": 115.89814155372619,
+        "LATITUDE": -31.89425471863741,
+        "MOST_RECORDED_ROAD": "Walter Rd West",
+        "ROAD_RECORDS": 58,
+        "CRASHES_2024": 55,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 57.8,
+        "NEIGHBOUR_BLEND": 50.875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8921797,
+              -31.8981259
+            ],
+            [
+              115.9027626,
+              -31.8992493
+            ],
+            [
+              115.904103,
+              -31.8903833
+            ],
+            [
+              115.893521,
+              -31.88926
+            ],
+            [
+              115.8921797,
+              -31.8981259
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1505_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1505_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 63,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1505,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1504500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.89933855117651,
+        "LATITUDE": -31.95744251549044,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 55,
+        "CRASHES_2024": 64,
+        "CRASHES_2025": 50,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 54.2,
+        "NEIGHBOUR_BLEND": 50.975
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8933732,
+              -31.9613141
+            ],
+            [
+              115.9039623,
+              -31.9624375
+            ],
+            [
+              115.9053035,
+              -31.9535707
+            ],
+            [
+              115.8947152,
+              -31.9524474
+            ],
+            [
+              115.8933732,
+              -31.9613141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1496_-3566",
+      "properties": {
+        "CELL_ID": "AA1K_-1496_-3566",
+        "TARGET_YEAR": 2027,
+        "RANK": 64,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1496,
+        "GY": -3566,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1495500.0,
+        "CENTRE_N_M": -3565500.0,
+        "LONGITUDE": 116.01063564500329,
+        "LATITUDE": -31.861117962730102,
+        "MOST_RECORDED_ROAD": "Great Northern Hwy",
+        "ROAD_RECORDS": 95,
+        "CRASHES_2024": 57,
+        "CRASHES_2025": 57,
+        "MEAN_ANNUAL_COUNT": 57.0,
+        "RECENT_WEIGHTED": 57.0,
+        "NEIGHBOUR_BLEND": 46.6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.0046797,
+              -31.8649934
+            ],
+            [
+              116.0152605,
+              -31.866109
+            ],
+            [
+              116.0165912,
+              -31.8572423
+            ],
+            [
+              116.0060113,
+              -31.8561269
+            ],
+            [
+              116.0046797,
+              -31.8649934
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3597",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3597",
+        "TARGET_YEAR": 2027,
+        "RANK": 65,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3597,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3596500.0,
+        "LONGITUDE": 115.85259861995091,
+        "LATITUDE": -32.12367487489921,
+        "MOST_RECORDED_ROAD": "North Lake Rd",
+        "ROAD_RECORDS": 26,
+        "CRASHES_2024": 57,
+        "CRASHES_2025": 56,
+        "MEAN_ANNUAL_COUNT": 56.5,
+        "RECENT_WEIGHTED": 56.3,
+        "NEIGHBOUR_BLEND": 51.800000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8466223,
+              -32.1275455
+            ],
+            [
+              115.8572274,
+              -32.1286724
+            ],
+            [
+              115.8585745,
+              -32.1198041
+            ],
+            [
+              115.8479703,
+              -32.1186772
+            ],
+            [
+              115.8466223,
+              -32.1275455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1518_-3562",
+      "properties": {
+        "CELL_ID": "AA1K_-1518_-3562",
+        "TARGET_YEAR": 2027,
+        "RANK": 66,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1518,
+        "GY": -3562,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1517500.0,
+        "CENTRE_N_M": -3561500.0,
+        "LONGITUDE": 115.78332015924434,
+        "LATITUDE": -31.800942716549706,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy (Northbound) off to Whitfords Av",
+        "ROAD_RECORDS": 45,
+        "CRASHES_2024": 57,
+        "CRASHES_2025": 55,
+        "MEAN_ANNUAL_COUNT": 56.0,
+        "RECENT_WEIGHTED": 55.6,
+        "NEIGHBOUR_BLEND": 47.087500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7773593,
+              -31.8048089
+            ],
+            [
+              115.7879318,
+              -31.8059402
+            ],
+            [
+              115.7892806,
+              -31.7970763
+            ],
+            [
+              115.778709,
+              -31.7959451
+            ],
+            [
+              115.7773593,
+              -31.8048089
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1516_-3582",
+      "properties": {
+        "CELL_ID": "AA1K_-1516_-3582",
+        "TARGET_YEAR": 2027,
+        "RANK": 67,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1516,
+        "GY": -3582,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1515500.0,
+        "CENTRE_N_M": -3581500.0,
+        "LONGITUDE": 115.77747011844288,
+        "LATITUDE": -31.980503696367172,
+        "MOST_RECORDED_ROAD": "Stirling Hwy",
+        "ROAD_RECORDS": 48,
+        "CRASHES_2024": 53,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 56.0,
+        "RECENT_WEIGHTED": 57.2,
+        "NEIGHBOUR_BLEND": 48.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7714991,
+              -31.9843706
+            ],
+            [
+              115.7820892,
+              -31.9855025
+            ],
+            [
+              115.7834407,
+              -31.9766366
+            ],
+            [
+              115.7728515,
+              -31.9755047
+            ],
+            [
+              115.7714991,
+              -31.9843706
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1516_-3567",
+      "properties": {
+        "CELL_ID": "AA1K_-1516_-3567",
+        "TARGET_YEAR": 2027,
+        "RANK": 68,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1516,
+        "GY": -3567,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1515500.0,
+        "CENTRE_N_M": -3566500.0,
+        "LONGITUDE": 115.79772440028096,
+        "LATITUDE": -31.847525302707638,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 79,
+        "CRASHES_2024": 37,
+        "CRASHES_2025": 75,
+        "MEAN_ANNUAL_COUNT": 56.0,
+        "RECENT_WEIGHTED": 63.6,
+        "NEIGHBOUR_BLEND": 49.962500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7917615,
+              -31.8513923
+            ],
+            [
+              115.8023387,
+              -31.8525227
+            ],
+            [
+              115.8036869,
+              -31.8436581
+            ],
+            [
+              115.7931105,
+              -31.8425278
+            ],
+            [
+              115.7917615,
+              -31.8513923
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3581",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3581",
+        "TARGET_YEAR": 2027,
+        "RANK": 69,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3581,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3580500.0,
+        "LONGITUDE": 115.81058952445804,
+        "LATITUDE": -31.975029879634594,
+        "MOST_RECORDED_ROAD": "Stirling Hwy",
+        "ROAD_RECORDS": 56,
+        "CRASHES_2024": 56,
+        "CRASHES_2025": 53,
+        "MEAN_ANNUAL_COUNT": 54.5,
+        "RECENT_WEIGHTED": 53.9,
+        "NEIGHBOUR_BLEND": 47.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.80462,
+              -31.9788981
+            ],
+            [
+              115.8152099,
+              -31.9800277
+            ],
+            [
+              115.8165586,
+              -31.9711615
+            ],
+            [
+              115.8059696,
+              -31.970032
+            ],
+            [
+              115.80462,
+              -31.9788981
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3572",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3572",
+        "TARGET_YEAR": 2027,
+        "RANK": 70,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3572,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3571500.0,
+        "LONGITUDE": 115.91796763304663,
+        "LATITUDE": -31.905366256874938,
+        "MOST_RECORDED_ROAD": "Collier Rd",
+        "ROAD_RECORDS": 33,
+        "CRASHES_2024": 50,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 54.5,
+        "RECENT_WEIGHTED": 56.3,
+        "NEIGHBOUR_BLEND": 48.6375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9120059,
+              -31.9092383
+            ],
+            [
+              115.92259,
+              -31.9103604
+            ],
+            [
+              115.923929,
+              -31.901494
+            ],
+            [
+              115.9133457,
+              -31.9003721
+            ],
+            [
+              115.9120059,
+              -31.9092383
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1515_-3617",
+      "properties": {
+        "CELL_ID": "AA1K_-1515_-3617",
+        "TARGET_YEAR": 2027,
+        "RANK": 71,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1515,
+        "GY": -3617,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1514500.0,
+        "CENTRE_N_M": -3616500.0,
+        "LONGITUDE": 115.74063382146909,
+        "LATITUDE": -32.29200487691006,
+        "MOST_RECORDED_ROAD": "Read St",
+        "ROAD_RECORDS": 77,
+        "CRASHES_2024": 57,
+        "CRASHES_2025": 51,
+        "MEAN_ANNUAL_COUNT": 54.0,
+        "RECENT_WEIGHTED": 52.8,
+        "NEIGHBOUR_BLEND": 45.6375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.734644,
+              -32.295872
+            ],
+            [
+              115.7452647,
+              -32.297007
+            ],
+            [
+              115.7466232,
+              -32.2881375
+            ],
+            [
+              115.7360034,
+              -32.2870026
+            ],
+            [
+              115.734644,
+              -32.295872
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1511_-3589",
+      "properties": {
+        "CELL_ID": "AA1K_-1511_-3589",
+        "TARGET_YEAR": 2027,
+        "RANK": 72,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1511,
+        "GY": -3589,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1510500.0,
+        "CENTRE_N_M": -3588500.0,
+        "LONGITUDE": 115.82098247628956,
+        "LATITUDE": -32.04822145283703,
+        "MOST_RECORDED_ROAD": "Leach Hwy",
+        "ROAD_RECORDS": 79,
+        "CRASHES_2024": 48,
+        "CRASHES_2025": 60,
+        "MEAN_ANNUAL_COUNT": 54.0,
+        "RECENT_WEIGHTED": 56.4,
+        "NEIGHBOUR_BLEND": 47.425000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8150092,
+              -32.0520904
+            ],
+            [
+              115.8256065,
+              -32.0532194
+            ],
+            [
+              115.8269553,
+              -32.0443523
+            ],
+            [
+              115.8163589,
+              -32.0432234
+            ],
+            [
+              115.8150092,
+              -32.0520904
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3588",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3588",
+        "TARGET_YEAR": 2027,
+        "RANK": 73,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3588,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3587500.0,
+        "LONGITUDE": 115.84352405545216,
+        "LATITUDE": -32.04161065620483,
+        "MOST_RECORDED_ROAD": "Leach Hwy",
+        "ROAD_RECORDS": 96,
+        "CRASHES_2024": 55,
+        "CRASHES_2025": 52,
+        "MEAN_ANNUAL_COUNT": 53.5,
+        "RECENT_WEIGHTED": 52.9,
+        "NEIGHBOUR_BLEND": 48.987500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.837552,
+              -32.0454805
+            ],
+            [
+              115.8481489,
+              -32.0466079
+            ],
+            [
+              115.8494957,
+              -32.0377406
+            ],
+            [
+              115.8388997,
+              -32.0366133
+            ],
+            [
+              115.837552,
+              -32.0454805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3579",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3579",
+        "TARGET_YEAR": 2027,
+        "RANK": 74,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3579,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3578500.0,
+        "LONGITUDE": 115.87681815728335,
+        "LATITUDE": -31.964060804110495,
+        "MOST_RECORDED_ROAD": "Albany Hwy",
+        "ROAD_RECORDS": 53,
+        "CRASHES_2024": 71,
+        "CRASHES_2025": 36,
+        "MEAN_ANNUAL_COUNT": 53.5,
+        "RECENT_WEIGHTED": 46.5,
+        "NEIGHBOUR_BLEND": 49.962500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8708516,
+              -31.9679315
+            ],
+            [
+              115.8814412,
+              -31.9690565
+            ],
+            [
+              115.8827843,
+              -31.9601899
+            ],
+            [
+              115.8721956,
+              -31.959065
+            ],
+            [
+              115.8708516,
+              -31.9679315
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1519_-3573",
+      "properties": {
+        "CELL_ID": "AA1K_-1519_-3573",
+        "TARGET_YEAR": 2027,
+        "RANK": 75,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1519,
+        "GY": -3573,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1518500.0,
+        "CENTRE_N_M": -3572500.0,
+        "LONGITUDE": 115.75788389489313,
+        "LATITUDE": -31.897318114723006,
+        "MOST_RECORDED_ROAD": "West Coast Hwy",
+        "ROAD_RECORDS": 52,
+        "CRASHES_2024": 60,
+        "CRASHES_2025": 46,
+        "MEAN_ANNUAL_COUNT": 53.0,
+        "RECENT_WEIGHTED": 50.2,
+        "NEIGHBOUR_BLEND": 44.50000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7519168,
+              -31.9011838
+            ],
+            [
+              115.7624985,
+              -31.902317
+            ],
+            [
+              115.7638506,
+              -31.8934522
+            ],
+            [
+              115.7532697,
+              -31.8923191
+            ],
+            [
+              115.7519168,
+              -31.9011838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3568",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3568",
+        "TARGET_YEAR": 2027,
+        "RANK": 76,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3568,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3567500.0,
+        "LONGITUDE": 115.89158344161795,
+        "LATITUDE": -31.866533782150647,
+        "MOST_RECORDED_ROAD": "Reid Hwy",
+        "ROAD_RECORDS": 47,
+        "CRASHES_2024": 47,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 53.0,
+        "RECENT_WEIGHTED": 55.4,
+        "NEIGHBOUR_BLEND": 48.300000000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8856229,
+              -31.8704046
+            ],
+            [
+              115.8962029,
+              -31.8715284
+            ],
+            [
+              115.8975436,
+              -31.8626628
+            ],
+            [
+              115.8869644,
+              -31.861539
+            ],
+            [
+              115.8856229,
+              -31.8704046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1512_-3589",
+      "properties": {
+        "CELL_ID": "AA1K_-1512_-3589",
+        "TARGET_YEAR": 2027,
+        "RANK": 77,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1512,
+        "GY": -3589,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1511500.0,
+        "CENTRE_N_M": -3588500.0,
+        "LONGITUDE": 115.81038570755761,
+        "LATITUDE": -32.04709211120193,
+        "MOST_RECORDED_ROAD": "Leach Hwy",
+        "ROAD_RECORDS": 66,
+        "CRASHES_2024": 51,
+        "CRASHES_2025": 54,
+        "MEAN_ANNUAL_COUNT": 52.5,
+        "RECENT_WEIGHTED": 53.1,
+        "NEIGHBOUR_BLEND": 45.7125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8044121,
+              -32.0509607
+            ],
+            [
+              115.8150092,
+              -32.0520904
+            ],
+            [
+              115.8163589,
+              -32.0432234
+            ],
+            [
+              115.8057626,
+              -32.0420937
+            ],
+            [
+              115.8044121,
+              -32.0509607
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1497_-3589",
+      "properties": {
+        "CELL_ID": "AA1K_-1497_-3589",
+        "TARGET_YEAR": 2027,
+        "RANK": 78,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1497,
+        "GY": -3589,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1496500.0,
+        "CENTRE_N_M": -3588500.0,
+        "LONGITUDE": 115.96936067696002,
+        "LATITUDE": -32.06395517907153,
+        "MOST_RECORDED_ROAD": "Spencer Rd",
+        "ROAD_RECORDS": 73,
+        "CRASHES_2024": 45,
+        "CRASHES_2025": 60,
+        "MEAN_ANNUAL_COUNT": 52.5,
+        "RECENT_WEIGHTED": 55.5,
+        "NEIGHBOUR_BLEND": 44.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9633919,
+              -32.06783
+            ],
+            [
+              115.9739923,
+              -32.0689488
+            ],
+            [
+              115.975329,
+              -32.0600801
+            ],
+            [
+              115.9647294,
+              -32.0589615
+            ],
+            [
+              115.9633919,
+              -32.06783
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3591",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3591",
+        "TARGET_YEAR": 2027,
+        "RANK": 79,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3591,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3590500.0,
+        "LONGITUDE": 115.79708683246098,
+        "LATITUDE": -32.0636960203528,
+        "MOST_RECORDED_ROAD": "South St",
+        "ROAD_RECORDS": 56,
+        "CRASHES_2024": 56,
+        "CRASHES_2025": 48,
+        "MEAN_ANNUAL_COUNT": 52.0,
+        "RECENT_WEIGHTED": 50.4,
+        "NEIGHBOUR_BLEND": 44.85
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7911118,
+              -32.0675641
+            ],
+            [
+              115.8017104,
+              -32.0686948
+            ],
+            [
+              115.8030614,
+              -32.0598277
+            ],
+            [
+              115.7924637,
+              -32.0586971
+            ],
+            [
+              115.7911118,
+              -32.0675641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1501_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1501_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 80,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1501,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1500500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.94570854098659,
+        "LATITUDE": -31.93532922981738,
+        "MOST_RECORDED_ROAD": "Tonkin Hwy",
+        "ROAD_RECORDS": 50,
+        "CRASHES_2024": 40,
+        "CRASHES_2025": 64,
+        "MEAN_ANNUAL_COUNT": 52.0,
+        "RECENT_WEIGHTED": 56.8,
+        "NEIGHBOUR_BLEND": 47.5625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9397461,
+              -31.9392025
+            ],
+            [
+              115.9503335,
+              -31.9403227
+            ],
+            [
+              115.9516706,
+              -31.9314558
+            ],
+            [
+              115.941084,
+              -31.9303357
+            ],
+            [
+              115.9397461,
+              -31.9392025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3644",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3644",
+        "TARGET_YEAR": 2027,
+        "RANK": 81,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3644,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3643500.0,
+        "LONGITUDE": 115.72514690742443,
+        "LATITUDE": -32.53379179512615,
+        "MOST_RECORDED_ROAD": "Pinjarra Rd",
+        "ROAD_RECORDS": 35,
+        "CRASHES_2024": 49,
+        "CRASHES_2025": 54,
+        "MEAN_ANNUAL_COUNT": 51.5,
+        "RECENT_WEIGHTED": 52.5,
+        "NEIGHBOUR_BLEND": 43.1625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7191429,
+              -32.5376597
+            ],
+            [
+              115.7297875,
+              -32.5387962
+            ],
+            [
+              115.7311505,
+              -32.5299237
+            ],
+            [
+              115.7205067,
+              -32.5287873
+            ],
+            [
+              115.7191429,
+              -32.5376597
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3575",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3575",
+        "TARGET_YEAR": 2027,
+        "RANK": 82,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3575,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3574500.0,
+        "LONGITUDE": 115.81868040048813,
+        "LATITUDE": -31.921834679770644,
+        "MOST_RECORDED_ROAD": "Harborne St",
+        "ROAD_RECORDS": 45,
+        "CRASHES_2024": 52,
+        "CRASHES_2025": 51,
+        "MEAN_ANNUAL_COUNT": 51.5,
+        "RECENT_WEIGHTED": 51.3,
+        "NEIGHBOUR_BLEND": 47.362500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8127141,
+              -31.9257029
+            ],
+            [
+              115.8232989,
+              -31.9268319
+            ],
+            [
+              115.8246463,
+              -31.9179662
+            ],
+            [
+              115.8140623,
+              -31.9168374
+            ],
+            [
+              115.8127141,
+              -31.9257029
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1513_-3574",
+      "properties": {
+        "CELL_ID": "AA1K_-1513_-3574",
+        "TARGET_YEAR": 2027,
+        "RANK": 83,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1513,
+        "GY": -3574,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1512500.0,
+        "CENTRE_N_M": -3573500.0,
+        "LONGITUDE": 115.82002809785898,
+        "LATITUDE": -31.91296913537924,
+        "MOST_RECORDED_ROAD": "Mitchell Fwy",
+        "ROAD_RECORDS": 33,
+        "CRASHES_2024": 50,
+        "CRASHES_2025": 53,
+        "MEAN_ANNUAL_COUNT": 51.5,
+        "RECENT_WEIGHTED": 52.1,
+        "NEIGHBOUR_BLEND": 50.8125
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8140623,
+              -31.9168374
+            ],
+            [
+              115.8246463,
+              -31.9179662
+            ],
+            [
+              115.8259934,
+              -31.9091007
+            ],
+            [
+              115.8154104,
+              -31.9079719
+            ],
+            [
+              115.8140623,
+              -31.9168374
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1517_-3585",
+      "properties": {
+        "CELL_ID": "AA1K_-1517_-3585",
+        "TARGET_YEAR": 2027,
+        "RANK": 84,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1517,
+        "GY": -3585,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1516500.0,
+        "CENTRE_N_M": -3584500.0,
+        "LONGITUDE": 115.76282102559829,
+        "LATITUDE": -32.00596928580661,
+        "MOST_RECORDED_ROAD": "Stirling Hwy",
+        "ROAD_RECORDS": 49,
+        "CRASHES_2024": 50,
+        "CRASHES_2025": 52,
+        "MEAN_ANNUAL_COUNT": 51.0,
+        "RECENT_WEIGHTED": 51.4,
+        "NEIGHBOUR_BLEND": 43.37500000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.756848,
+              -32.0098358
+            ],
+            [
+              115.7674405,
+              -32.0109688
+            ],
+            [
+              115.7687936,
+              -32.0021026
+            ],
+            [
+              115.758202,
+              -32.0009697
+            ],
+            [
+              115.756848,
+              -32.0098358
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1516_-3571",
+      "properties": {
+        "CELL_ID": "AA1K_-1516_-3571",
+        "TARGET_YEAR": 2027,
+        "RANK": 85,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1516,
+        "GY": -3571,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1515500.0,
+        "CENTRE_N_M": -3570500.0,
+        "LONGITUDE": 115.79232817875271,
+        "LATITUDE": -31.882984202801087,
+        "MOST_RECORDED_ROAD": "Karrinyup Morley Hwy",
+        "ROAD_RECORDS": 74,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 43,
+        "MEAN_ANNUAL_COUNT": 51.0,
+        "RECENT_WEIGHTED": 47.8,
+        "NEIGHBOUR_BLEND": 46.587500000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7863631,
+              -31.8868512
+            ],
+            [
+              115.7969438,
+              -31.887982
+            ],
+            [
+              115.7982928,
+              -31.879117
+            ],
+            [
+              115.787713,
+              -31.8779863
+            ],
+            [
+              115.7863631,
+              -31.8868512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1509_-3571",
+      "properties": {
+        "CELL_ID": "AA1K_-1509_-3571",
+        "TARGET_YEAR": 2027,
+        "RANK": 86,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1509,
+        "GY": -3571,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1508500.0,
+        "CENTRE_N_M": -3570500.0,
+        "LONGITUDE": 115.86639520248323,
+        "LATITUDE": -31.890881256557513,
+        "MOST_RECORDED_ROAD": "Karrinyup Morley Hwy",
+        "ROAD_RECORDS": 51,
+        "CRASHES_2024": 48,
+        "CRASHES_2025": 54,
+        "MEAN_ANNUAL_COUNT": 51.0,
+        "RECENT_WEIGHTED": 52.2,
+        "NEIGHBOUR_BLEND": 43.45
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8604324,
+              -31.8947512
+            ],
+            [
+              115.8710146,
+              -31.8958768
+            ],
+            [
+              115.8723576,
+              -31.8870111
+            ],
+            [
+              115.8617763,
+              -31.8858856
+            ],
+            [
+              115.8604324,
+              -31.8947512
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1520_-3557",
+      "properties": {
+        "CELL_ID": "AA1K_-1520_-3557",
+        "TARGET_YEAR": 2027,
+        "RANK": 87,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1520,
+        "GY": -3557,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1519500.0,
+        "CENTRE_N_M": -3556500.0,
+        "LONGITUDE": 115.76892844102106,
+        "LATITUDE": -31.754361539457012,
+        "MOST_RECORDED_ROAD": "Joondalup Dr",
+        "ROAD_RECORDS": 68,
+        "CRASHES_2024": 59,
+        "CRASHES_2025": 42,
+        "MEAN_ANNUAL_COUNT": 50.5,
+        "RECENT_WEIGHTED": 47.1,
+        "NEIGHBOUR_BLEND": 44.150000000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7629697,
+              -31.758227
+            ],
+            [
+              115.7735374,
+              -31.7593592
+            ],
+            [
+              115.7748868,
+              -31.7504959
+            ],
+            [
+              115.7643199,
+              -31.7493638
+            ],
+            [
+              115.7629697,
+              -31.758227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1511_-3563",
+      "properties": {
+        "CELL_ID": "AA1K_-1511_-3563",
+        "TARGET_YEAR": 2027,
+        "RANK": 88,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1511,
+        "GY": -3563,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1510500.0,
+        "CENTRE_N_M": -3562500.0,
+        "LONGITUDE": 115.85598648941101,
+        "LATITUDE": -31.817707997529315,
+        "MOST_RECORDED_ROAD": "Mirrabooka Av",
+        "ROAD_RECORDS": 83,
+        "CRASHES_2024": 50,
+        "CRASHES_2025": 51,
+        "MEAN_ANNUAL_COUNT": 50.5,
+        "RECENT_WEIGHTED": 50.7,
+        "NEIGHBOUR_BLEND": 42.362500000000004
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8500273,
+              -31.8215771
+            ],
+            [
+              115.8606022,
+              -31.8227034
+            ],
+            [
+              115.8619452,
+              -31.8138386
+            ],
+            [
+              115.8513712,
+              -31.8127125
+            ],
+            [
+              115.8500273,
+              -31.8215771
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1499_-3585",
+      "properties": {
+        "CELL_ID": "AA1K_-1499_-3585",
+        "TARGET_YEAR": 2027,
+        "RANK": 89,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1499,
+        "GY": -3585,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1498500.0,
+        "CENTRE_N_M": -3584500.0,
+        "LONGITUDE": 115.95351466708253,
+        "LATITUDE": -32.026243497033036,
+        "MOST_RECORDED_ROAD": "William St",
+        "ROAD_RECORDS": 51,
+        "CRASHES_2024": 45,
+        "CRASHES_2025": 56,
+        "MEAN_ANNUAL_COUNT": 50.5,
+        "RECENT_WEIGHTED": 52.7,
+        "NEIGHBOUR_BLEND": 47.25000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9475474,
+              -32.0301175
+            ],
+            [
+              115.958144,
+              -32.0312373
+            ],
+            [
+              115.9594815,
+              -32.0223693
+            ],
+            [
+              115.9488858,
+              -32.0212496
+            ],
+            [
+              115.9475474,
+              -32.0301175
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3591",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3591",
+        "TARGET_YEAR": 2027,
+        "RANK": 90,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3591,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3590500.0,
+        "LONGITUDE": 115.89247935642372,
+        "LATITUDE": -32.07384221100318,
+        "MOST_RECORDED_ROAD": "Bannister Rd",
+        "ROAD_RECORDS": 53,
+        "CRASHES_2024": 49,
+        "CRASHES_2025": 51,
+        "MEAN_ANNUAL_COUNT": 50.0,
+        "RECENT_WEIGHTED": 50.4,
+        "NEIGHBOUR_BLEND": 42.2375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8865073,
+              -32.0777141
+            ],
+            [
+              115.8971079,
+              -32.0788382
+            ],
+            [
+              115.898451,
+              -32.0699701
+            ],
+            [
+              115.8878513,
+              -32.0688461
+            ],
+            [
+              115.8865073,
+              -32.0777141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1503_-3576",
+      "properties": {
+        "CELL_ID": "AA1K_-1503_-3576",
+        "TARGET_YEAR": 2027,
+        "RANK": 91,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1503,
+        "GY": -3576,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1502500.0,
+        "CENTRE_N_M": -3575500.0,
+        "LONGITUDE": 115.92319567060471,
+        "LATITUDE": -31.941954168591746,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 73,
+        "CRASHES_2024": 45,
+        "CRASHES_2025": 55,
+        "MEAN_ANNUAL_COUNT": 50.0,
+        "RECENT_WEIGHTED": 52.0,
+        "NEIGHBOUR_BLEND": 43.875
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.917232,
+              -31.9458266
+            ],
+            [
+              115.9278199,
+              -31.9469483
+            ],
+            [
+              115.9291589,
+              -31.9380815
+            ],
+            [
+              115.9185719,
+              -31.9369599
+            ],
+            [
+              115.917232,
+              -31.9458266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1507_-3598",
+      "properties": {
+        "CELL_ID": "AA1K_-1507_-3598",
+        "TARGET_YEAR": 2027,
+        "RANK": 92,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1507,
+        "GY": -3598,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1506500.0,
+        "CENTRE_N_M": -3597500.0,
+        "LONGITUDE": 115.85125096781218,
+        "LATITUDE": -32.132543234139284,
+        "MOST_RECORDED_ROAD": "Beeliar Dr",
+        "ROAD_RECORDS": 55,
+        "CRASHES_2024": 55,
+        "CRASHES_2025": 44,
+        "MEAN_ANNUAL_COUNT": 49.5,
+        "RECENT_WEIGHTED": 47.3,
+        "NEIGHBOUR_BLEND": 45.400000000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8452741,
+              -32.1364138
+            ],
+            [
+              115.8558801,
+              -32.1375409
+            ],
+            [
+              115.8572274,
+              -32.1286724
+            ],
+            [
+              115.8466223,
+              -32.1275455
+            ],
+            [
+              115.8452741,
+              -32.1364138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3578",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3578",
+        "TARGET_YEAR": 2027,
+        "RANK": 93,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3578,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3577500.0,
+        "LONGITUDE": 115.90992737623901,
+        "LATITUDE": -31.958565547730494,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 56,
+        "CRASHES_2024": 38,
+        "CRASHES_2025": 61,
+        "MEAN_ANNUAL_COUNT": 49.5,
+        "RECENT_WEIGHTED": 54.1,
+        "NEIGHBOUR_BLEND": 46.6375
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9039623,
+              -31.9624375
+            ],
+            [
+              115.9145517,
+              -31.9635602
+            ],
+            [
+              115.915892,
+              -31.9546934
+            ],
+            [
+              115.9053035,
+              -31.9535707
+            ],
+            [
+              115.9039623,
+              -31.9624375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1504_-3571",
+      "properties": {
+        "CELL_ID": "AA1K_-1504_-3571",
+        "TARGET_YEAR": 2027,
+        "RANK": 94,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1504,
+        "GY": -3571,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1503500.0,
+        "CENTRE_N_M": -3570500.0,
+        "LONGITUDE": 115.91930689881553,
+        "LATITUDE": -31.89650002966249,
+        "MOST_RECORDED_ROAD": "Tonkin Hwy",
+        "ROAD_RECORDS": 46,
+        "CRASHES_2024": 45,
+        "CRASHES_2025": 54,
+        "MEAN_ANNUAL_COUNT": 49.5,
+        "RECENT_WEIGHTED": 51.3,
+        "NEIGHBOUR_BLEND": 46.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9133457,
+              -31.9003721
+            ],
+            [
+              115.923929,
+              -31.901494
+            ],
+            [
+              115.9252677,
+              -31.8926278
+            ],
+            [
+              115.9146852,
+              -31.8915059
+            ],
+            [
+              115.9133457,
+              -31.9003721
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1497_-3580",
+      "properties": {
+        "CELL_ID": "AA1K_-1497_-3580",
+        "TARGET_YEAR": 2027,
+        "RANK": 95,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1497,
+        "GY": -3580,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1496500.0,
+        "CENTRE_N_M": -3579500.0,
+        "LONGITUDE": 115.98138559867873,
+        "LATITUDE": -31.984141563874065,
+        "MOST_RECORDED_ROAD": "Tonkin Hwy",
+        "ROAD_RECORDS": 46,
+        "CRASHES_2024": 45,
+        "CRASHES_2025": 53,
+        "MEAN_ANNUAL_COUNT": 49.0,
+        "RECENT_WEIGHTED": 50.6,
+        "NEIGHBOUR_BLEND": 42.725
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.9754217,
+              -31.9880165
+            ],
+            [
+              115.9860144,
+              -31.9891343
+            ],
+            [
+              115.987349,
+              -31.9802665
+            ],
+            [
+              115.9767573,
+              -31.9791488
+            ],
+            [
+              115.9754217,
+              -31.9880165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1495_-3572",
+      "properties": {
+        "CELL_ID": "AA1K_-1495_-3572",
+        "TARGET_YEAR": 2027,
+        "RANK": 96,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1495,
+        "GY": -3572,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1494500.0,
+        "CENTRE_N_M": -3571500.0,
+        "LONGITUDE": 116.01323041858338,
+        "LATITUDE": -31.915434831225063,
+        "MOST_RECORDED_ROAD": "Roe Hwy",
+        "ROAD_RECORDS": 69,
+        "CRASHES_2024": 48,
+        "CRASHES_2025": 50,
+        "MEAN_ANNUAL_COUNT": 49.0,
+        "RECENT_WEIGHTED": 49.4,
+        "NEIGHBOUR_BLEND": 40.400000000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              116.0072715,
+              -31.9193106
+            ],
+            [
+              116.0178577,
+              -31.9204261
+            ],
+            [
+              116.0191889,
+              -31.9115588
+            ],
+            [
+              116.0086036,
+              -31.9104434
+            ],
+            [
+              116.0072715,
+              -31.9193106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1515_-3568",
+      "properties": {
+        "CELL_ID": "AA1K_-1515_-3568",
+        "TARGET_YEAR": 2027,
+        "RANK": 97,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1515,
+        "GY": -3568,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1514500.0,
+        "CENTRE_N_M": -3567500.0,
+        "LONGITUDE": 115.80695342858729,
+        "LATITUDE": -31.857519921073663,
+        "MOST_RECORDED_ROAD": "Reid Hwy",
+        "ROAD_RECORDS": 67,
+        "CRASHES_2024": 38,
+        "CRASHES_2025": 59,
+        "MEAN_ANNUAL_COUNT": 48.5,
+        "RECENT_WEIGHTED": 52.7,
+        "NEIGHBOUR_BLEND": 45.650000000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8009903,
+              -31.8613874
+            ],
+            [
+              115.8115686,
+              -31.8625171
+            ],
+            [
+              115.8129161,
+              -31.8536523
+            ],
+            [
+              115.8023387,
+              -31.8525227
+            ],
+            [
+              115.8009903,
+              -31.8613874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1505_-3579",
+      "properties": {
+        "CELL_ID": "AA1K_-1505_-3579",
+        "TARGET_YEAR": 2027,
+        "RANK": 98,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": false,
+        "GX": -1505,
+        "GY": -3579,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1504500.0,
+        "CENTRE_N_M": -3578500.0,
+        "LONGITUDE": 115.89799686720276,
+        "LATITUDE": -31.96630928110955,
+        "MOST_RECORDED_ROAD": "Great Eastern Hwy",
+        "ROAD_RECORDS": 35,
+        "CRASHES_2024": 41,
+        "CRASHES_2025": 56,
+        "MEAN_ANNUAL_COUNT": 48.5,
+        "RECENT_WEIGHTED": 51.5,
+        "NEIGHBOUR_BLEND": 47.72500000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.892031,
+              -31.9701808
+            ],
+            [
+              115.902621,
+              -31.9713044
+            ],
+            [
+              115.9039623,
+              -31.9624375
+            ],
+            [
+              115.8933732,
+              -31.9613141
+            ],
+            [
+              115.892031,
+              -31.9701808
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1519_-3559",
+      "properties": {
+        "CELL_ID": "AA1K_-1519_-3559",
+        "TARGET_YEAR": 2027,
+        "RANK": 99,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": true,
+        "GX": -1519,
+        "GY": -3559,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1518500.0,
+        "CENTRE_N_M": -3558500.0,
+        "LONGITUDE": 115.77679746601852,
+        "LATITUDE": -31.773220184430205,
+        "MOST_RECORDED_ROAD": "Ocean Reef Upper Swan Hwy",
+        "ROAD_RECORDS": 55,
+        "CRASHES_2024": 51,
+        "CRASHES_2025": 45,
+        "MEAN_ANNUAL_COUNT": 48.0,
+        "RECENT_WEIGHTED": 46.8,
+        "NEIGHBOUR_BLEND": 41.35000000000001
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.7708379,
+              -31.777086
+            ],
+            [
+              115.7814076,
+              -31.7782177
+            ],
+            [
+              115.7827566,
+              -31.7693541
+            ],
+            [
+              115.7721878,
+              -31.7682226
+            ],
+            [
+              115.7708379,
+              -31.777086
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AA1K_-1512_-3572",
+      "properties": {
+        "CELL_ID": "AA1K_-1512_-3572",
+        "TARGET_YEAR": 2027,
+        "RANK": 100,
+        "TOP_100": true,
+        "TIED_AT_BOUNDARY": true,
+        "GX": -1512,
+        "GY": -3572,
+        "CELL_SIZE_M": 1000,
+        "CENTRE_E_M": -1511500.0,
+        "CENTRE_N_M": -3571500.0,
+        "LONGITUDE": 115.8333046887249,
+        "LATITUDE": -31.89636657777166,
+        "MOST_RECORDED_ROAD": "Main St",
+        "ROAD_RECORDS": 50,
+        "CRASHES_2024": 48,
+        "CRASHES_2025": 48,
+        "MEAN_ANNUAL_COUNT": 48.0,
+        "RECENT_WEIGHTED": 48.0,
+        "NEIGHBOUR_BLEND": 47.2625
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.8273403,
+              -31.9002352
+            ],
+            [
+              115.8379228,
+              -31.9013632
+            ],
+            [
+              115.8392686,
+              -31.8924977
+            ],
+            [
+              115.8286871,
+              -31.8913699
+            ],
+            [
+              115.8273403,
+              -31.9002352
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

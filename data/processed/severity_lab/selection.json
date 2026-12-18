@@ -1,0 +1,110 @@
+{
+  "winner": "RF-30",
+  "config": {
+    "family": "Random forest",
+    "min_samples_leaf": 30
+  },
+  "seed": 42,
+  "threshold": 0.13582818738369357,
+  "workload": 2736,
+  "base": [
+    "X_WEEK_SIN",
+    "X_WEEK_COS",
+    "X_WEEKEND",
+    "X_SEASON_SIN",
+    "X_SEASON_COS",
+    "X_LATITUDE",
+    "X_LONGITUDE"
+  ],
+  "clock": [
+    "X_CLOCK_SIN",
+    "X_CLOCK_COS",
+    "X_CLOCK_2_SIN",
+    "X_CLOCK_2_COS"
+  ],
+  "spatial": [
+    "X_PRIOR_JUNCTION_50M",
+    "X_JUNCTION_DISTANCE_M",
+    "X_PRIOR_CRASHES_250M",
+    "X_PRIOR_CRASHES_1KM"
+  ],
+  "sklearn": "1.10.0",
+  "search": {
+    "LR-0.01": {
+      "family": "Logistic regression",
+      "C": 0.01
+    },
+    "LR-0.1": {
+      "family": "Logistic regression",
+      "C": 0.1
+    },
+    "LR-1.0": {
+      "family": "Logistic regression",
+      "C": 1.0
+    },
+    "RF-30": {
+      "family": "Random forest",
+      "min_samples_leaf": 30
+    },
+    "RF-100": {
+      "family": "Random forest",
+      "min_samples_leaf": 100
+    },
+    "GB-7-50-100": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 50,
+      "learning_rate": 0.07,
+      "max_iter": 100
+    },
+    "GB-7-50-200": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 50,
+      "learning_rate": 0.035,
+      "max_iter": 200
+    },
+    "GB-7-150-100": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 150,
+      "learning_rate": 0.07,
+      "max_iter": 100
+    },
+    "GB-7-150-200": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 150,
+      "learning_rate": 0.035,
+      "max_iter": 200
+    },
+    "GB-15-50-100": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50,
+      "learning_rate": 0.07,
+      "max_iter": 100
+    },
+    "GB-15-50-200": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 50,
+      "learning_rate": 0.035,
+      "max_iter": 200
+    },
+    "GB-15-150-100": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 150,
+      "learning_rate": 0.07,
+      "max_iter": 100
+    },
+    "GB-15-150-200": {
+      "family": "Gradient boosting",
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 150,
+      "learning_rate": 0.035,
+      "max_iter": 200
+    }
+  }
+}
